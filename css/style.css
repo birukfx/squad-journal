@@ -1,0 +1,22 @@
+﻿:root {
+      --gradient-primary: linear-gradient(135deg, #10b981, #14d8a0);
+      --gradient-card: linear-gradient(135deg, #111821, #0d1218);
+      --gradient-hero: radial-gradient(ellipse at 50% 0%, rgba(16,185,129,0.16), transparent 54%), linear-gradient(180deg, #101b20 0%, #0f1419 58%, #0a0f13 100%);
+      --shadow-card: 0 4px 24px -4px rgba(0,0,0,0.5);
+      --shadow-glow: 0 0 40px rgba(16,185,129,0.15);
+    }
+    html, body { min-height: 100%; background-color: #0f1419; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: #0f1419; color: #f3f5f7; }
+    .bg-gradient-primary { background: var(--gradient-primary); }
+    .bg-gradient-card { background: var(--gradient-card); }
+    .bg-gradient-hero { background: var(--gradient-hero) !important; }
+    .shadow-card { box-shadow: var(--shadow-card); }
+    .shadow-glow { box-shadow: var(--shadow-glow); }
+    .transition-smooth { transition: all 0.3s cubic-bezier(0.4,0,0.2,1); }
+    .text-numeric { font-variant-numeric: tabular-nums; }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    input, textarea, select { color-scheme: dark; }
+    .fade-in { animation: fadeIn 0.2s ease-out; }
+    @keyframes fadeIn { from { opacity:0; transform: translateY(6px);} to { opacity:1; transform: translateY(0);} }
+    .chart-bar { transition: height 0.3s ease; }

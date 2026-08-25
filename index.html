@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Squad-Journal - Trading Journal for Serious Traders</title>
+  <meta name="description" content="Squad-Journal helps you log trades, spot patterns, and grow your edge with a clean daily trading journal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: '#0f1419', foreground: '#f3f5f7', card: '#111821', primary: '#10b981',
+            'primary-foreground': '#0f1419', secondary: '#1a202c', 'muted-foreground': '#94a3b8',
+            destructive: '#ef4444', success: '#10b981', warning: '#f59e0b', border: '#1f2937',
+            input: '#1a202c', ring: '#10b981'
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          borderRadius: { DEFAULT: '0.75rem' }
+        }
+      }
+    };
+  </script>
+  <script src="https://unpkg.com/@supabase/supabase-js@2.108.1/dist/umd/supabase.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-gradient-hero">
+  <div id="app" class="min-h-screen"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
