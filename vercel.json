@@ -1,0 +1,7 @@
+{
+  "buildCommand": "echo 'No build required'",
+  "devCommand": "npx serve .",
+  "installCommand": "npm install",
+  "framework": null,
+  "outputDirectory": "."
+}
